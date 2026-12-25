@@ -3,6 +3,7 @@ name: Code Checks
 on:
   push:
     branches:
+      - ci/55385
       - main
       - 3.1.x
   pull_request:
